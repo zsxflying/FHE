@@ -1,0 +1,241 @@
+// Verilated -*- C++ -*-
+// DESCRIPTION: Verilator output: Design implementation internals
+// See VBarrettReduce.h for the primary calling header
+
+#include "VBarrettReduce__pch.h"
+#include "VBarrettReduce___024root.h"
+
+VL_ATTR_COLD void VBarrettReduce___024root___eval_static(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___eval_static\n"); );
+}
+
+VL_ATTR_COLD void VBarrettReduce___024root___eval_initial(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___eval_initial\n"); );
+    // Body
+    vlSelf->__Vtrigprevexpr___TOP__clk__0 = vlSelf->clk;
+}
+
+VL_ATTR_COLD void VBarrettReduce___024root___eval_final(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___eval_final\n"); );
+}
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void VBarrettReduce___024root___dump_triggers__stl(VBarrettReduce___024root* vlSelf);
+#endif  // VL_DEBUG
+VL_ATTR_COLD bool VBarrettReduce___024root___eval_phase__stl(VBarrettReduce___024root* vlSelf);
+
+VL_ATTR_COLD void VBarrettReduce___024root___eval_settle(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___eval_settle\n"); );
+    // Init
+    IData/*31:0*/ __VstlIterCount;
+    CData/*0:0*/ __VstlContinue;
+    // Body
+    __VstlIterCount = 0U;
+    vlSelf->__VstlFirstIteration = 1U;
+    __VstlContinue = 1U;
+    while (__VstlContinue) {
+        if (VL_UNLIKELY((0x64U < __VstlIterCount))) {
+#ifdef VL_DEBUG
+            VBarrettReduce___024root___dump_triggers__stl(vlSelf);
+#endif
+            VL_FATAL_MT("/Users/rick/SpinalCode/Automorphism/tmp/job_17/BarrettReduce.v", 6, "", "Settle region did not converge.");
+        }
+        __VstlIterCount = ((IData)(1U) + __VstlIterCount);
+        __VstlContinue = 0U;
+        if (VBarrettReduce___024root___eval_phase__stl(vlSelf)) {
+            __VstlContinue = 1U;
+        }
+        vlSelf->__VstlFirstIteration = 0U;
+    }
+}
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void VBarrettReduce___024root___dump_triggers__stl(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___dump_triggers__stl\n"); );
+    // Body
+    if ((1U & (~ (IData)(vlSelf->__VstlTriggered.any())))) {
+        VL_DBG_MSGF("         No triggers active\n");
+    }
+    if ((1ULL & vlSelf->__VstlTriggered.word(0U))) {
+        VL_DBG_MSGF("         'stl' region trigger index 0 is active: Internal 'stl' trigger - first iteration\n");
+    }
+}
+#endif  // VL_DEBUG
+
+VL_ATTR_COLD void VBarrettReduce___024root___stl_sequent__TOP__0(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___stl_sequent__TOP__0\n"); );
+    // Body
+    vlSelf->BarrettReduce__DOT__mul1__DOT____VdfgTmp_h3f9dec0e__0 
+        = (((IData)(vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_12) 
+            << 0x11U) | vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_5);
+    vlSelf->BarrettReduce__DOT__sub1 = (vlSelf->BarrettReduce__DOT__sub0 
+                                        - vlSelf->BarrettReduce__DOT__q_s2);
+    vlSelf->__VdfgTmp_h5ecd379b__0 = ((vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_38 
+                                       << 5U) | (0x1fU 
+                                                 & ((IData)(vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_33) 
+                                                    >> 4U)));
+    vlSelf->io_dout = (0x7fffffffU & ((vlSelf->BarrettReduce__DOT__sub1 
+                                       >> 0x1fU) ? vlSelf->BarrettReduce__DOT__sub1
+                                       : vlSelf->BarrettReduce__DOT__sub0));
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout 
+        = ((0x3c00000U & ((IData)(vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_41) 
+                          << 0x16U)) | vlSelf->__VdfgTmp_h5ecd379b__0);
+}
+
+VL_ATTR_COLD void VBarrettReduce___024root___eval_stl(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___eval_stl\n"); );
+    // Body
+    if ((1ULL & vlSelf->__VstlTriggered.word(0U))) {
+        VBarrettReduce___024root___stl_sequent__TOP__0(vlSelf);
+        vlSelf->__Vm_traceActivity[1U] = 1U;
+        vlSelf->__Vm_traceActivity[0U] = 1U;
+    }
+}
+
+VL_ATTR_COLD void VBarrettReduce___024root___eval_triggers__stl(VBarrettReduce___024root* vlSelf);
+
+VL_ATTR_COLD bool VBarrettReduce___024root___eval_phase__stl(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___eval_phase__stl\n"); );
+    // Init
+    CData/*0:0*/ __VstlExecute;
+    // Body
+    VBarrettReduce___024root___eval_triggers__stl(vlSelf);
+    __VstlExecute = vlSelf->__VstlTriggered.any();
+    if (__VstlExecute) {
+        VBarrettReduce___024root___eval_stl(vlSelf);
+    }
+    return (__VstlExecute);
+}
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void VBarrettReduce___024root___dump_triggers__act(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___dump_triggers__act\n"); );
+    // Body
+    if ((1U & (~ (IData)(vlSelf->__VactTriggered.any())))) {
+        VL_DBG_MSGF("         No triggers active\n");
+    }
+    if ((1ULL & vlSelf->__VactTriggered.word(0U))) {
+        VL_DBG_MSGF("         'act' region trigger index 0 is active: @(posedge clk)\n");
+    }
+}
+#endif  // VL_DEBUG
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void VBarrettReduce___024root___dump_triggers__nba(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___dump_triggers__nba\n"); );
+    // Body
+    if ((1U & (~ (IData)(vlSelf->__VnbaTriggered.any())))) {
+        VL_DBG_MSGF("         No triggers active\n");
+    }
+    if ((1ULL & vlSelf->__VnbaTriggered.word(0U))) {
+        VL_DBG_MSGF("         'nba' region trigger index 0 is active: @(posedge clk)\n");
+    }
+}
+#endif  // VL_DEBUG
+
+VL_ATTR_COLD void VBarrettReduce___024root___ctor_var_reset(VBarrettReduce___024root* vlSelf) {
+    if (false && vlSelf) {}  // Prevent unused
+    VBarrettReduce__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    VBarrettReduce___024root___ctor_var_reset\n"); );
+    // Body
+    vlSelf->io_din = VL_RAND_RESET_Q(64);
+    vlSelf->io_q = VL_RAND_RESET_I(31);
+    vlSelf->io_mu = VL_RAND_RESET_Q(37);
+    vlSelf->io_dout = VL_RAND_RESET_I(31);
+    vlSelf->clk = 0;
+    vlSelf->reset = VL_RAND_RESET_I(1);
+    vlSelf->BarrettReduce__DOT___zz_din_s0 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT___zz_din_s0_1 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT___zz_din_s0_2 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT___zz_din_s0_3 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT___zz_din_s0_4 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT__din_s0 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT__io_q_delay_1 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__io_q_delay_2 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__io_q_delay_3 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__io_q_delay_4 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__io_q_delay_5 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__q_s0 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__din_s0_delay_1 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT__din_s0_delay_2 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT__din_s0_delay_3 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT__din_s1 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT__q_s0_delay_1 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__q_s0_delay_2 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__q_s0_delay_3 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__q_s1 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__sub0 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT__q_s2 = VL_RAND_RESET_I(31);
+    vlSelf->BarrettReduce__DOT__sub1 = VL_RAND_RESET_I(32);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_2 = VL_RAND_RESET_Q(43);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_8 = VL_RAND_RESET_I(26);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_9 = VL_RAND_RESET_I(11);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_10 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_11 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_12 = VL_RAND_RESET_I(3);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_13 = VL_RAND_RESET_Q(44);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_18 = VL_RAND_RESET_I(26);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_19 = VL_RAND_RESET_I(11);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_20 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_21 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_22 = VL_RAND_RESET_I(3);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_23 = VL_RAND_RESET_Q(36);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_27 = VL_RAND_RESET_I(26);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_28 = VL_RAND_RESET_I(11);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_29 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_30 = VL_RAND_RESET_I(3);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_31 = VL_RAND_RESET_I(30);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_32 = VL_RAND_RESET_I(9);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_33 = VL_RAND_RESET_I(9);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_34 = VL_RAND_RESET_I(11);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_35 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_36 = VL_RAND_RESET_I(3);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_37 = VL_RAND_RESET_I(29);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_38 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_39 = VL_RAND_RESET_I(11);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_40 = VL_RAND_RESET_I(3);
+    vlSelf->BarrettReduce__DOT__mul0__DOT___zz_io_dout_41 = VL_RAND_RESET_I(14);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout = VL_RAND_RESET_I(26);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_2 = VL_RAND_RESET_Q(43);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_3 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_4 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_5 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_6 = VL_RAND_RESET_I(26);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_7 = VL_RAND_RESET_I(10);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_8 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_9 = VL_RAND_RESET_I(14);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_10 = VL_RAND_RESET_Q(41);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_11 = VL_RAND_RESET_I(9);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_12 = VL_RAND_RESET_I(9);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_13 = VL_RAND_RESET_I(10);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_14 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_16 = VL_RAND_RESET_Q(33);
+    vlSelf->BarrettReduce__DOT__mul1__DOT___zz_io_dout_17 = VL_RAND_RESET_I(17);
+    vlSelf->BarrettReduce__DOT__mul1__DOT____VdfgTmp_h3f9dec0e__0 = 0;
+    vlSelf->__VdfgTmp_h5ecd379b__0 = 0;
+    vlSelf->__Vtrigprevexpr___TOP__clk__0 = VL_RAND_RESET_I(1);
+    vlSelf->__VactDidInit = 0;
+    for (int __Vi0 = 0; __Vi0 < 2; ++__Vi0) {
+        vlSelf->__Vm_traceActivity[__Vi0] = 0;
+    }
+}

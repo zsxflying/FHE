@@ -1,0 +1,6 @@
+- 巴雷特模约减： BarrettReduce
+- 模加减： ModAddSub
+- 模乘：MudMult
+- 统一置换：
+  - 桶形移位器：BarrelShifter
+  - 转置bram：Transpose

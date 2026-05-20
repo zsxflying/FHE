@@ -1,0 +1,7 @@
+VBarrettReduce__Syms.o: VBarrettReduce__Syms.cpp VBarrettReduce__pch.h \
+  /Users/rick/HDL/cadSuite/oss-cad-suite/share/verilator/include/verilated.h \
+  /Users/rick/HDL/cadSuite/oss-cad-suite/share/verilator/include/verilatedos.h \
+  /Users/rick/HDL/cadSuite/oss-cad-suite/share/verilator/include/verilated_config.h \
+  /Users/rick/HDL/cadSuite/oss-cad-suite/share/verilator/include/verilated_types.h \
+  /Users/rick/HDL/cadSuite/oss-cad-suite/share/verilator/include/verilated_funcs.h \
+  VBarrettReduce__Syms.h VBarrettReduce.h VBarrettReduce___024root.h
